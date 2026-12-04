@@ -1,6 +1,11 @@
 # Анимированный экран загрузки
 
+
 [![Maintainability](https://qlty.sh/gh/Aiku2/projects/Loading-screen/maintainability.svg)](https://qlty.sh/gh/Aiku2/projects/Loading-screen)
+
+
+![Демонстрация работы](./demo.gif)
+
 
 ## Описание проекта
 
