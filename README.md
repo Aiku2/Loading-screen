@@ -1,5 +1,7 @@
 # Анимированный экран загрузки
 
+[![Maintainability](https://qlty.sh/gh/Aiku2/projects/Loading-screen/maintainability.svg)](https://qlty.sh/gh/Aiku2/projects/Loading-screen)
+
 ## Описание проекта
 
 Проект представляет собой одностраничный сайт, демонстрирующий анимированный экран загрузки, стилизованный под дизайн мессенджера Slack.
